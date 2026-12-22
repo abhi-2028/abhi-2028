@@ -1,104 +1,63 @@
-<img data-importer="image" align="right" height="175" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
+<p align="center">
+  <img src="https://readme-store.coldempire.de/poster?style=ronin&amp;text=Abhirup+Biswas&amp;sub=One+cut.+One+commit." width="100%" alt="Abhirup Biswas. One cut. One commit.">
+</p>
 
-###
+<p align="center">
+  <a href="https://github.com/abhi-2028"><img src="https://readme-store.coldempire.de/social?name=github&amp;style=quiet&amp;theme=ronin" alt="github"></a>
+  <a href="https://www.linkedin.com/in/abhirup-biswas-260167322/"><img src="https://readme-store.coldempire.de/social?name=linkedin&amp;style=quiet&amp;theme=ronin" alt="linkedin"></a>
+  <img src="https://readme-store.coldempire.de/social?name=email&amp;style=quiet&amp;theme=ronin" alt="email">
+</p>
 
-<div data-importer="socials" align="center">
-  <a href="https://www.linkedin.com/in/abhirup-biswas-260167322/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://x.com/AbhirupCode" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
-  </a>
-  <a href="https://discordapp.com/users/878471999977033748" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
-  </a>
-  <a href="https://www.instagram.com/abhirupzz/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  </a>
-</div>
+<p align="center">
+  <img src="https://readme-store.coldempire.de/dialogue?style=rpg&amp;world=ronin&amp;name=Abhirup+Biswas&amp;text=Hi%2C+I+am+Abhirup+Biswas.+I+build+things%2C+break+things%2C+and+write+down+what+I+learned.&amp;hair=000000&amp;theme=ronin" width="100%" alt="Hi, I am Abhirup Biswas. I build things, break things, and write down what I learned.">
+</p>
 
-###
+<p align="center">
+  <img src="https://readme-store.coldempire.de/trail?style=ronin" width="100%" alt="">
+</p>
 
-<div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=abhi-2028.abhi-2028&"  />
-</div>
+<p align="center">
+  <img src="https://readme-store.coldempire.de/chapter?style=ronin&amp;n=1&amp;text=Skills" width="100%" alt="Skills">
+</p>
 
-###
+<p align="center">
+  <img src="https://readme-store.coldempire.de/icons?i=ts%2Creact%2Cnextjs%2Cpython%2Crust%2Cpostgres%2Cdocker%2Cfigma%2Cgit%2Cvercel&amp;style=glass&amp;theme=ronin" alt="What I work with">
+</p>
 
-<h1 data-importer="text" align="center">Hello, World! 👋 Welcome to my GitHub profile.</h1>
+<p align="center">
+  <img src="https://readme-store.coldempire.de/chapter?style=ronin&amp;n=2&amp;text=Power+level" width="100%" alt="Power level">
+</p>
 
-###
+<p align="center">
+  <img src="https://readme-store.coldempire.de/saga?user=abhi-2028&amp;style=ronin&amp;title=Abhirup+Biswas" width="100%" alt="Streak and stats">
+</p>
 
-<h3 data-importer="text" align="left">👩‍💻  About Me</h3>
+<p align="center">
+  <img src="https://readme-store.coldempire.de/graph?user=abhi-2028&amp;style=area&amp;theme=ronin" width="100%" alt="Contributions this month">
+</p>
 
-###
+<p align="center">
+  <img src="https://readme-store.coldempire.de/pet?user=abhi-2028&amp;style=room&amp;theme=ronin" width="100%" alt="Blip, my pet. It eats commits">
+</p>
 
-<p data-importer="text" align="left">I'm Abhirup Biswas, a Computer Science Engineering student from ICFAI University, Dehradun, passionate about backend development, full-stack web development, and AI/ML.<br><br>🚀 I'm currently working on full-stack MERN projects and sharpening my backend development skills.<br>📚 I'm currently learning System Design, Machine Learning, and advanced Data Structures & Algorithms in Java.<br>💡 I'm passionate about building scalable applications, solving real-world problems, and continuously expanding my technical expertise.<br>⚡ In my free time, I enjoy playing badminton, exploring new technologies, contributing to personal projects, and listening to music.</p>
+<p align="center">
+  <img src="https://readme-store.coldempire.de/chapter?style=ronin&amp;n=3&amp;text=Quests" width="100%" alt="Quests">
+</p>
 
-###
+<p align="center">
+  <img src="https://readme-store.coldempire.de/project?title=My+best+project&amp;about=Say+what+it+does+in+one+honest+sentence.&amp;style=browser&amp;color=C02A25&amp;theme=ronin" width="48%" alt="My best project">
+  <img src="https://readme-store.coldempire.de/project?title=My+odd+one&amp;about=The+one+you+made+at+3+am+and+still+love.&amp;style=browser&amp;icon=rocket&amp;color=2F3A4A&amp;theme=ronin" width="48%" alt="My odd one">
+</p>
 
-<h3 data-importer="text" align="left">🛠 Language and tools</h3>
+<p align="center">
+  <img src="https://readme-store.coldempire.de/tradingcard?user=abhi-2028&amp;style=holo&amp;world=ronin&amp;name=Abhirup+Biswas&amp;theme=ronin" width="38%" alt="Abhirup Biswas as a card">
+  <img src="https://readme-store.coldempire.de/skills?style=orbit&amp;list=Java%3AIntermediate%3BJavaScript%3AIntermediate%3BTypeScript%3ABeginner%3BC%3AIntermediate%3BHTML%3AIntermediate%3BCSS%3AIntermediate%3BReact.js%3AIntermediate%3BNode.js%3AIntermediate%3BExpress.js%3AIntermediate%3BMongoDB%3AIntermediate%3BMongoose%3AIntermediate%3BREST+APIs%3AIntermediate%3BMERN+Stack%3AIntermediate%3BSQL%3ABeginner%3BGit%3AIntermediate%3BGitHub%3AIntermediate%3BData+Structures+%26+Algorithms%3AIntermediate%3BOOP%3AIntermediate%3BDBMS%3AIntermediate%3BOperating+Systems%3ABeginner%3BComputer+Networks%3ABeginner%3BSystem+Design%3ABeginner%3BAuthentication+%26+Authorization%3AIntermediate%3BJWT%3AIntermediate%3BRedis%3ABeginner%3BDocker%3ABeginner%3BAWS%3ABeginner%3BPostgreSQL%3ABeginner%3BPrisma%3ABeginner%3BTailwind+CSS%3AIntermediate%3BRedux%3ABeginner%3BZustand%3ABeginner%3BPostman%3AIntermediate%3BCloudinary%3AIntermediate&amp;center=skills&amp;theme=ronin" width="54%" alt="Skills in orbit">
+</p>
 
-###
+<p align="center">
+  <img src="https://readme-store.coldempire.de/trail?style=ronin" width="100%" alt="">
+</p>
 
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-plain-wordmark.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain-wordmark.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain-wordmark.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original-wordmark.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" alt="numpy logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" height="40" alt="anaconda logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="40" alt="npm logo"  />
-</div>
-
-###
-
-<h3 data-importer="text" align="center">🔥   My Stats :</h3>
-
-###
-
-<div data-importer="stats" align="center">
-  <img src="https://streak-stats.demolab.com?user=abhi-2028&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
-
-###
-
-<br clear="both">
-
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhi-2028/abhi-2028/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abhi-2028/abhi-2028/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abhi-2028/abhi-2028/pacman-output/pacman-contribution-graph.svg?game=pacman">
-</picture>
-
-###
+<p align="center">
+  <img src="https://readme-store.coldempire.de/typing?lines=Thanks+for+stopping+by%3BOne+cut.+One+commit.&amp;align=center&amp;width=840&amp;size=24&amp;theme=ronin" width="100%" alt="Thanks for stopping by">
+</p>
