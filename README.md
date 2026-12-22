@@ -45,12 +45,12 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-store.coldempire.de/project?title=My+best+project&amp;about=Say+what+it+does+in+one+honest+sentence.&amp;style=browser&amp;color=C02A25&amp;theme=ronin" width="48%" alt="My best project">
+  <a href="https://url-sml.vercel.app/"><img src="https://readme-store.coldempire.de/project?title=URL+Shortner&amp;about=Say+what+it+does+in+one+honest+sentence.&amp;style=browser&amp;color=C02A25&amp;theme=ronin&amp;url=https%3A%2F%2Furl-sml.vercel.app%2F&amp;tags=React%2C+MongoDB%2C+Vite%2C+Javascript" width="48%" alt="My best project"></a>
   <img src="https://readme-store.coldempire.de/project?title=My+odd+one&amp;about=The+one+you+made+at+3+am+and+still+love.&amp;style=browser&amp;icon=rocket&amp;color=2F3A4A&amp;theme=ronin" width="48%" alt="My odd one">
 </p>
 
 <p align="center">
-  <img src="https://readme-store.coldempire.de/tradingcard?user=abhi-2028&amp;style=holo&amp;world=ronin&amp;name=Abhirup+Biswas&amp;theme=ronin" width="38%" alt="Abhirup Biswas as a card">
+  <img src="https://readme-store.coldempire.de/tradingcard?user=abhi-2028&amp;style=holo&amp;world=ronin&amp;name=Abhirup+Biswas&amp;mood=calm&amp;theme=ronin" width="38%" alt="Abhirup Biswas as a card">
   <img src="https://readme-store.coldempire.de/skills?style=orbit&amp;list=Java%3AIntermediate%3BJavaScript%3AIntermediate%3BTypeScript%3ABeginner%3BC%3AIntermediate%3BHTML%3AIntermediate%3BCSS%3AIntermediate%3BReact.js%3AIntermediate%3BNode.js%3AIntermediate%3BExpress.js%3AIntermediate%3BMongoDB%3AIntermediate%3BMongoose%3AIntermediate%3BREST+APIs%3AIntermediate%3BMERN+Stack%3AIntermediate%3BSQL%3ABeginner%3BGit%3AIntermediate%3BGitHub%3AIntermediate%3BData+Structures+%26+Algorithms%3AIntermediate%3BOOP%3AIntermediate%3BDBMS%3AIntermediate%3BOperating+Systems%3ABeginner%3BComputer+Networks%3ABeginner%3BSystem+Design%3ABeginner%3BAuthentication+%26+Authorization%3AIntermediate%3BJWT%3AIntermediate%3BRedis%3ABeginner%3BDocker%3ABeginner%3BAWS%3ABeginner%3BPostgreSQL%3ABeginner%3BPrisma%3ABeginner%3BTailwind+CSS%3AIntermediate%3BRedux%3ABeginner%3BZustand%3ABeginner%3BPostman%3AIntermediate%3BCloudinary%3AIntermediate&amp;center=skills&amp;theme=ronin" width="54%" alt="Skills in orbit">
 </p>
 
